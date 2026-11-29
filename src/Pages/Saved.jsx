@@ -47,7 +47,6 @@ function Saved() {
               <th>Bike</th>
               <th>Email</th>
               <th>Phone</th>
-              {/* <th>Status</th> */}
               <th>Action</th>
             </tr>
           </thead>
@@ -61,11 +60,7 @@ function Saved() {
                   <td>{item.bikeName}</td>
                   <td>{item.email}</td>
                   <td>{item.phone}</td>
-                  <td>
-                    {/* <span className="badge bg-warning text-dark">
-                      {item.status}
-                    </span> */}
-                  </td>
+                  
                   <td>
                     <button onClick={() => removeBooking(item.id)}
                       className="btn btn-danger">

@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const axiosInstance = axios.create({
-    baseURL:"http://localhost:3000",
+    baseURL:"https://bikes-server-0g7m.onrender.com",
     timeout:10000,
 });
 

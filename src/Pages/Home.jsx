@@ -1,65 +1,118 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-import { FaArrowRight } from 'react-icons/fa'
 
 function Home() {
   return (
     <div>
-      <div className="container-fluid p-5 text-light"
-        style={{
-          background: 'linear-gradient(90deg,#111827,#343434)',
-          minHeight: '550px',
-          display: 'flex',
-          alignItems: 'center'
-        }}>
 
-        <div className="container">
-          <div className="row align-items-center">
-            <div className="col-lg-7">
-              <p className="text-warning fw-bold">PREMIUM MOTORCYCLE RENTALS</p>
+      {/* Landing */}
 
-              <h1 className="display-2 fw-bold">FIND YOUR <span className="text-warning">PERFECT</span> RIDE. </h1>
-              <p className="fs-5 text-secondary">Discover premium motorcycles and experience the freedom of every journey.</p>
-              <Link to="/bikes" className="btn btn-warning btn-lg mt-3">EXPLORE BIKES <FaArrowRight /></Link>
-            </div>
+      <div style={{ height: "100vh", backgroundImage: 'url(https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=2000)', backgroundSize: "cover", backgroundPosition: "center", backgroundAttachment: "fixed" }} className='d-flex justify-content-center align-items-center'>
+        <div style={{ backgroundColor: "rgba(0,0,0,0.55)" }} className='text-center rounded p-5 w-50 text-light'>
+          <h1 className='display-4 fw-bold'> EXPERIENCE THE FREEDOM OF THE OPEN ROAD</h1>
+          <p className='fs-5 my-4'>Discover legendary motorcycles and enjoy unforgettable rides.Your next adventure starts here.</p>
 
-            <div className="col-lg-5 text-center mt-4">
-              <div className="mt-4">
-                <img
-                  src="https://img.magnific.com/premium-photo/motorcycle-wallpaper_1134901-266675.jpg?w=1500" alt="Premium Motorcycle" className="img-fluid rounded-4 shadow-lg" style={{ width: "100%", maxHeight: "450px", objectFit: "cover" }} />
-              </div>
+          <Link to={'/bikes'} style={{ backgroundColor: "#b68c63" }} className='btn text-light px-4 py-2'>Explore Bikes</Link>
+        </div>
+      </div>
 
-            </div>
+
+      {/* About */}
+
+      <div className='container my-5'>
+        <h1 className='text-center my-5'>About Vintage Rides</h1>
+        <div className='row align-items-center'>
+          <div className='col-lg-1'></div>
+          <div className='col-lg-5'>
+
+            <p style={{ textAlign: "justify", fontSize: "20px" }}> Vintage Rides is your destination for discovering and experiencing premium motorcycles. We bring together iconic designs, powerful performance and the spirit of adventure.</p>
+
+            <p style={{ textAlign: "justify", fontSize: "20px" }}>Whether you love classic motorcycles or modern superbikes, our collection offers something special for every motorcycle enthusiast.</p>
+
+            <p style={{ textAlign: "justify", fontSize: "20px" }}>Explore our collection, choose your favourite motorcycle and book your ride easily through our platform.</p>
+
+            <p style={{ textAlign: "justify", fontSize: "20px" }}>Our mission is to make every ride memorable with quality bikes and a smooth booking experience.</p>
+
+          </div>
+          <div className='col-lg-1'></div>
+          <div className='col-lg-5'>
+            <img style={{ height: "75%" }} className='img-fluid my-4 rounded' src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1000" alt="Vintage Motorcycle" />
           </div>
         </div>
       </div>
 
-      <div className="container text-center py-5">
-        <h2 className="fw-bold">WHY VINTAGE RIDES?</h2>
-        <p className="text-secondary">Your journey starts with the right motorcycle.</p>
 
-        <div className="row g-4 mt-3">
-          <div className="col-md-4">
-            <div className="shadow rounded p-4 h-100">
-              <h3 className="text-warning">01</h3>
-              <h4>Premium Collection</h4>
-              <p>Explore carefully selected motorcycles.</p>
+      {/* Second Background Image */}
+
+      <div style={{ height: "100vh", backgroundImage: 'url(https://plus.unsplash.com/premium_photo-1673483274179-fa70dd117310?q=80&w=1269&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)', backgroundSize: "cover", backgroundPosition: "center", backgroundAttachment: "fixed" }} className='d-flex justify-content-center align-items-center'>
+        <div style={{ backgroundColor: "rgba(0,0,0,0.45)" }} className='text-center text-light p-5 rounded'>
+          <h1 className='display-4 fw-bold'>RIDE BEYOND LIMITS </h1>
+          <p className='fs-4'>Every motorcycle has a story. Make yours unforgettable.</p>
+        </div>
+      </div>
+
+
+      {/* Testimony */}
+
+      <div className='container my-5'>
+        <h1 className='text-center my-5'>Customer Reviews</h1>
+        <div className='row align-items-center'>
+          <div className='col-lg-1'></div>
+          <div className='col-lg-5 text-start'>
+            <h1>Trusted By Motorcycle Lovers</h1>
+            <div className='fs-5 mt-5'>
+
+              <p style={{ textAlign: "justify" }}> At Vintage Rides, we believe every journey should be an unforgettable experience. Our motorcycles are selected to bring excitement and freedom to every rider.
+              </p>
+
+              <p style={{ textAlign: "justify" }}> Our customers love the collection, easy booking process and the experience of riding their favourite motorcycles.
+              </p>
+
+              <p style={{ textAlign: "justify" }}>Join our community of motorcycle lovers and discover the joy of every ride.
+              </p>
+
             </div>
-          </div>
 
-          <div className="col-md-4">
-            <div className="shadow rounded p-4 h-100">
-              <h3 className="text-warning">02</h3>
-              <h4>Easy Booking</h4>
-              <p>Book your favourite bike in a few steps.</p>
-            </div>
           </div>
+          <div className='col-lg-1'></div>
+          <div className='col-lg-5'>
+            <div className='row'>
+              <div className="col-md-3">
+                <img style={{ height: "100px", width: "100%", objectFit: "cover" }} className='img-fluid my-3 rounded' src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300" alt="Customer"
+                />
+              </div>
 
-          <div className="col-md-4">
-            <div className="shadow rounded p-4 h-100">
-              <h3 className="text-warning">03</h3>
-              <h4>Best Experience</h4>
-              <p>Enjoy every kilometre of your journey.</p>
+              <div className="col-md-3">
+                <img style={{ height: "100px", width: "100%", objectFit: "cover" }} className='img-fluid my-3 rounded' src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300" alt="Customer"
+                />
+              </div>
+
+              <div className="col-md-3">
+                <img style={{ height: "100px", width: "100%", objectFit: "cover" }} className='img-fluid my-3 rounded' src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300" alt="Customer"
+                />
+              </div>
+              <div className="col-md-3">
+                <img style={{ height: "100px", width: "100%", objectFit: "cover" }} className='img-fluid my-3 rounded' src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300" alt="Customer"
+                />
+              </div>
+
+              <div className="col-md-3">
+                <img style={{ height: "100px", width: "100%", objectFit: "cover" }} className='img-fluid my-3 rounded' src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300" alt="Customer"
+                />
+              </div>
+
+              <div className="col-md-3">
+                <img style={{ height: "100px", width: "100%", objectFit: "cover" }} className='img-fluid my-3 rounded' src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=300" alt="Customer"
+                />
+              </div>
+
+              <div className="col-md-3">
+                <img style={{ height: "100px", width: "100%", objectFit: "cover" }} className='img-fluid my-3 rounded' src="https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?w=300" alt="Customer" />
+              </div>
+
+              <div className="col-md-3">
+                <img style={{ height: "100px", width: "100%", objectFit: "cover" }} className='img-fluid my-3 rounded' src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300" alt="Customer" />
+              </div>
             </div>
           </div>
         </div>
