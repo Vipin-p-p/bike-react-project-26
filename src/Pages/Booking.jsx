@@ -37,7 +37,7 @@ function Booking() {
           bikeId:id,
           bikeName:bike.name,
           price:bike.price,
-          status:'Pending'
+        
         })
 
         if(response.status === 201) {
@@ -79,11 +79,7 @@ function Booking() {
 
           <h5 className="text-warning">₹{bike.price} / Day</h5>
 
-          <Button fullWidth variant="contained"
-            sx={{background:'#d69e36',mt:2}}
-            onClick={handleBooking}>
-            CONFIRM BOOKING
-          </Button>
+          <Button fullWidth variant="contained" style={{background:'#d69e36',mt:2}} onClick={handleBooking}>CONFIRM BOOKING </Button>
 
         </div>
       </div>

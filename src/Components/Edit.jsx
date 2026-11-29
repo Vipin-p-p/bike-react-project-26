@@ -39,10 +39,7 @@ function Edit({bikeDetails,setBikeDetails}) {
 
   return (
     <>
-      <Button onClick={()=>setOpen(true)} style={{color:'black'}}>
-        <FaUserEdit/> Edit Bike
-      </Button>
-
+      <Button onClick={()=>setOpen(true)} style={{color:'black'}}><FaUserEdit/> Edit Bike</Button>
       <Modal open={open} onClose={()=>setOpen(false)}>
         <Box sx={style}>
           <h3 className="mb-4">Edit Bike Details</h3>
@@ -54,13 +51,9 @@ function Edit({bikeDetails,setBikeDetails}) {
               label={item}
               className="mb-3"
               value={bikeDetails?.[item] || ''}
-              onChange={e=>setBikeDetails({...bikeDetails,[item]:e.target.value})}
-            />
+              onChange={e=>setBikeDetails({...bikeDetails,[item]:e.target.value})}/>
           ))}
-
-          <Button variant="contained" onClick={handleEditBike}>
-            UPDATE BIKE
-          </Button>
+          <Button variant="contained" onClick={handleEditBike}> UPDATE BIKE</Button>
         </Box>
       </Modal>
     </>

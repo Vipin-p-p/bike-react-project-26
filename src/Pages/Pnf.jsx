@@ -10,9 +10,7 @@ function Pnf() {
       <h2>PAGE NOT FOUND</h2>
       <p className="text-secondary">Looks like you took the wrong road.</p>
 
-      <Link to="/" className="btn btn-dark mt-3">
-        BACK TO HOME
-      </Link>
+      <Link to={'/'} className="btn btn-dark mt-3">BACK TO HOME</Link>
     </div>
   )
 }

@@ -9,7 +9,7 @@ function Preview({bikeDetails}) {
       <img 
         src={bikeDetails.image}
         alt={bikeDetails.name}
-        className="img-fluid rounded mb-3" style={{height:'100px',width:'100%',objectFit:'cover'}}/>
+        className="img-fluid rounded mb-3" style={{height:'150px',width:'300px',objectFit:'cover'}}/>
 
       <h2>{bikeDetails.name}</h2>
       <h5 className="text-secondary">{bikeDetails.brand}</h5>

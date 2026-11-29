@@ -5,15 +5,15 @@ import Preview from '../Components/Preview'
 
 function Info() {
 
-  const [bikeDetails,setBikeDetails] = React.useState({
-    name:'',
-    brand:'',
-    category:'',
-    year:'',
-    engineCC:'',
-    price:'',
-    image:'',
-    description:''
+  const [bikeDetails, setBikeDetails] = React.useState({
+    name: '',
+    brand: '',
+    category: '',
+    year: '',
+    engineCC: '',
+    price: '',
+    image: '',
+    description: ''
   })
 
   return (
@@ -30,7 +30,7 @@ function Info() {
 
         <div className="col-lg-6">
           {bikeDetails.name &&
-            <Preview bikeDetails={bikeDetails}/>
+            <Preview bikeDetails={bikeDetails} />
           }
         </div>
       </div>

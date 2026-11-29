@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-import {  FaArrowRight } from 'react-icons/fa'
+import { FaArrowRight } from 'react-icons/fa'
 
 function Home() {
   return (
@@ -16,36 +16,17 @@ function Home() {
         <div className="container">
           <div className="row align-items-center">
             <div className="col-lg-7">
-              <p className="text-warning fw-bold">
-                PREMIUM MOTORCYCLE RENTALS
-              </p>
+              <p className="text-warning fw-bold">PREMIUM MOTORCYCLE RENTALS</p>
 
-              <h1 className="display-2 fw-bold">
-                FIND YOUR <span className="text-warning">PERFECT</span> RIDE.
-              </h1>
-
-              <p className="fs-5 text-secondary">
-                Discover premium motorcycles and experience
-                the freedom of every journey.
-              </p>
-
-              <Link to="/bikes" className="btn btn-warning btn-lg mt-3">
-                EXPLORE BIKES <FaArrowRight />
-              </Link>
+              <h1 className="display-2 fw-bold">FIND YOUR <span className="text-warning">PERFECT</span> RIDE. </h1>
+              <p className="fs-5 text-secondary">Discover premium motorcycles and experience the freedom of every journey.</p>
+              <Link to="/bikes" className="btn btn-warning btn-lg mt-3">EXPLORE BIKES <FaArrowRight /></Link>
             </div>
 
             <div className="col-lg-5 text-center mt-4">
               <div className="mt-4">
                 <img
-                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNoqFhee4HS2iRXbY2V-7ioTEtScI3zs7MqvCIk6_upphu3kf5705TuaHn&s=10"
-                  alt="Premium Motorcycle"
-                  className="img-fluid rounded-4 shadow-lg"
-                  style={{
-                    width: "100%",
-                    maxHeight: "450px",
-                    objectFit: "cover"
-                  }}
-                />
+                  src="https://img.magnific.com/premium-photo/motorcycle-wallpaper_1134901-266675.jpg?w=1500" alt="Premium Motorcycle" className="img-fluid rounded-4 shadow-lg" style={{ width: "100%", maxHeight: "450px", objectFit: "cover" }} />
               </div>
 
             </div>

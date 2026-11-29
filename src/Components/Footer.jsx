@@ -10,11 +10,7 @@ function Footer() {
           <h3 className="text-warning">
             <FaMotorcycle/> VINTAGE RIDES
           </h3>
-          <p className="mt-3">
-            Experience the freedom of the road with our premium
-            motorcycle collection. Find your perfect ride and
-            make every journey unforgettable.
-          </p>
+          <p className="mt-3">Experience the freedom of the road with our premium motorcycle collection. Find your perfect ride and make every journey unforgettable.</p>
         </div>
 
         <div className="col-lg-4">
@@ -27,7 +23,7 @@ function Footer() {
         <div className="col-lg-4">
           <h4 className="text-warning">Contact Us</h4>
           <p><MdOutlineEmail/> vintagerides@gmail.com</p>
-          <p>+91 9876543210</p>
+          <p>+91 9090909090</p>
           <div className="fs-4">
             <FaInstagram/>
             <FaFacebook className="mx-4"/>
@@ -37,9 +33,7 @@ function Footer() {
       </div>
 
       <hr/>
-      <p className="text-center mb-0">
-        © 2026 Vintage Rides. Ride Beyond Ordinary.
-      </p>
+      <p className="text-center mb-0">© 2026 Vintage Rides. Ride Beyond Ordinary.</p>
     </div>
   )
 }

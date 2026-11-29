@@ -15,16 +15,14 @@ function Header() {
           <FaMotorcycle className="fs-2 text-warning me-3"/>
 
           <Typography variant="h6" sx={{flexGrow:1,fontWeight:'bold'}}>
-            <Link to="/" className="text-light text-decoration-none">
-              VINTAGE RIDES
-            </Link>
+            <Link to={'/'} className="text-light text-decoration-none">VINTAGE RIDES </Link>
           </Typography>
 
-          <Link to="/" className="text-light text-decoration-none mx-3">HOME</Link>
-          <Link to="/bikes" className="text-light text-decoration-none mx-3">BIKES</Link>
-          <Link to="/all-bookings" className="text-light text-decoration-none mx-3">BOOKINGS</Link>
+          <Link to={'/'} className="text-light text-decoration-none mx-3">HOME</Link>
+          <Link to={'/bikes'} className="text-light text-decoration-none mx-3">BIKES</Link>
+          <Link to={'/all-bookings'} className="text-light text-decoration-none mx-3">BOOKINGS</Link>
 
-          <Link to="/add-bike" className="btn btn-warning fw-bold ms-3">
+          <Link to={"/add-bike" }className="btn btn-warning fw-bold ms-3">
             ADD BIKE
           </Link>
         </Toolbar>
