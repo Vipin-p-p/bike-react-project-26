@@ -1,38 +1,48 @@
-import React, { useEffect, useState } from 'react'
-import { getAllBookingsApi, deleteBookingApi } from '../service/apiService'
+
+import React,{useEffect,useState} from 'react'
+import { getAllBookingsApi,deleteBookingApi } from '../service/apiService'
 import { IoTrashBinSharp } from 'react-icons/io5'
 import { toast } from 'react-toastify'
 
 function Saved() {
 
-  const [allBookings, setAllBookings] = useState([])
+  const [allBookings,setAllBookings] = useState([])
+  const [currentPage,setCurrentPage] = useState(1)
 
-  useEffect(() => {
+  const bookingsPerPage = 5
+
+  useEffect(()=>{
     getBookings()
-  }, [])
+  },[])
 
   const getBookings = async () => {
     try {
       const response = await getAllBookingsApi()
       setAllBookings(response.data)
-    } catch (error) {
+    } catch(error) {
       console.log(error)
     }
   }
 
   const removeBooking = async (id) => {
-    if (confirm("Do you want to delete this booking?")) {
+    if(window.confirm("Do you want to delete this booking?")) {
       try {
         const response = await deleteBookingApi(id)
-        if (response.status === 200) {
+        if(response.status === 200) {
           toast.success("Booking Deleted")
           getBookings()
         }
-      } catch (error) {
+      } catch(error) {
         toast.error("Unable to delete booking")
       }
     }
   }
+
+  // Pagination
+  const lastIndex = currentPage * bookingsPerPage
+  const firstIndex = lastIndex - bookingsPerPage
+  const currentBookings = allBookings.slice(firstIndex,lastIndex)
+  const totalPages = Math.ceil(allBookings.length / bookingsPerPage)
 
   return (
     <div className="container my-5">
@@ -47,24 +57,25 @@ function Saved() {
               <th>Bike</th>
               <th>Email</th>
               <th>Phone</th>
+              
               <th>Action</th>
             </tr>
           </thead>
 
           <tbody>
-            {allBookings.length > 0 ?
-              allBookings.map((item, index) => (
+            {currentBookings.length > 0 ?
+              currentBookings.map((item,index)=>(
                 <tr key={item.id}>
-                  <td>{index + 1}</td>
+                  <td>{firstIndex + index + 1}</td>
                   <td>{item.customerName}</td>
                   <td>{item.bikeName}</td>
                   <td>{item.email}</td>
                   <td>{item.phone}</td>
-                  
+                 
                   <td>
-                    <button onClick={() => removeBooking(item.id)}
+                    <button onClick={()=>removeBooking(item.id)}
                       className="btn btn-danger">
-                      <IoTrashBinSharp />
+                      <IoTrashBinSharp/>
                     </button>
                   </td>
                 </tr>
@@ -79,8 +90,37 @@ function Saved() {
           </tbody>
         </table>
       </div>
+
+      {/* Pagination */}
+      {totalPages > 1 &&
+        <div className="d-flex justify-content-center align-items-center gap-2 mt-4">
+          <button
+            className="btn btn-dark"
+            disabled={currentPage === 1}
+            onClick={()=>setCurrentPage(currentPage-1)}>
+            Previous
+          </button>
+
+          {Array.from({length:totalPages},(_,index)=>(
+            <button
+              key={index}
+              className={`btn ${currentPage === index+1 ? 'btn-warning' : 'btn-outline-dark'}`}
+              onClick={()=>setCurrentPage(index+1)}>
+              {index+1}
+            </button>
+          ))}
+
+          <button
+            className="btn btn-dark"
+            disabled={currentPage === totalPages}
+            onClick={()=>setCurrentPage(currentPage+1)}>
+            Next
+          </button>
+        </div>
+      }
     </div>
   )
 }
 
 export default Saved
+
