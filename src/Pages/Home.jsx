@@ -44,12 +44,12 @@
 
 //       {/* Second Background Image */}
 
-//       <div style={{ height: "100vh", backgroundImage: 'url(https://plus.unsplash.com/premium_photo-1673483274179-fa70dd117310?q=80&w=1269&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)', backgroundSize: "cover", backgroundPosition: "center", backgroundAttachment: "fixed" }} className='d-flex justify-content-center align-items-center'>
-//         <div style={{ backgroundColor: "rgba(0,0,0,0.45)" }} className='text-center text-light p-5 rounded'>
-//           <h1 className='display-4 fw-bold'>RIDE BEYOND LIMITS </h1>
-//           <p className='fs-4'>Every motorcycle has a story. Make yours unforgettable.</p>
-//         </div>
-//       </div>
+      // <div style={{ height: "100vh", backgroundImage: 'url(https://plus.unsplash.com/premium_photo-1673483274179-fa70dd117310?q=80&w=1269&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)', backgroundSize: "cover", backgroundPosition: "center", backgroundAttachment: "fixed" }} className='d-flex justify-content-center align-items-center'>
+      //   <div style={{ backgroundColor: "rgba(0,0,0,0.45)" }} className='text-center text-light p-5 rounded'>
+      //     <h1 className='display-4 fw-bold'>RIDE BEYOND LIMITS </h1>
+      //     <p className='fs-4'>Every motorcycle has a story. Make yours unforgettable.</p>
+      //   </div>
+      // </div>
 
 
 //       {/* Testimony */}
@@ -192,48 +192,17 @@ function Home() {
             </div>
 
 
-            {/* Second Background Video */}
+            {/* Second Background  */}
 
-            <div
-                style={{
-                    minHeight: "70vh",
-                    position: "relative",
-                    overflow: "hidden"
-                }}
-                className='d-flex justify-content-center align-items-center py-5 px-3'
-            >
+                  <div style={{ height: "100vh", backgroundImage: 'url(https://plus.unsplash.com/premium_photo-1673483274179-fa70dd117310?q=80&w=1269&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)', backgroundSize: "cover", backgroundPosition: "center", backgroundAttachment: "fixed" }} className='d-flex justify-content-center align-items-center'>
+        <div style={{ backgroundColor: "rgba(0,0,0,0.45)" }} className='text-center text-light p-5 rounded'>
+          <h1 className='display-4 fw-bold'>RIDE BEYOND LIMITS </h1>
+          <p className='fs-4'>Every motorcycle has a story. Make yours unforgettable.</p>
+        </div>
+      </div>
 
-                <video
-                    autoPlay
-                    muted
-                    loop
-                    playsInline
-                    style={{
-                        position: "absolute",
-                        width: "100%",
-                        height: "100%",
-                        objectFit: "cover"
-                    }}
-                >
-                    <source src="/bike-video.mp4" type="video/mp4" />
-                </video>
 
-                <div
-                    style={{
-                        position: "absolute",
-                        inset: 0,
-                        backgroundColor: "rgba(0,0,0,0.5)"
-                    }}
-                ></div>
-
-                <div className='text-center text-light p-3 p-md-5 position-relative' style={{ zIndex: 1 }}>
-
-                    <h1 className='display-4 fw-bold'>RIDE BEYOND LIMITS</h1>
-                    <p className='fs-4'>Every motorcycle has a story. Make yours unforgettable.</p>
-
-                </div>
-
-            </div>
+           
 
 
             {/* Why Choose Vintage Rides */}
@@ -306,11 +275,10 @@ function Home() {
                             <small className='text-muted'>Motorcycle Lover</small>
                         </div>
                     </div>
-
                     <div className='col-12 col-md-4'>
                         <div className='card shadow p-4 h-100 border-0'>
-                            <div className='text-warning mb-3'></div>
-                            <FaStar/><FaStar/><FaStar/><FaStar/><FaStar/>
+                            <div className='text-warning mb-3'>
+                                <FaStar/><FaStar/><FaStar/><FaStar/><FaStar/>
                             </div>
                             <p className='text-muted'>“A great platform for motorcycle lovers. The bike details and booking features make everything convenient.”</p>
                             <h5 className='mt-auto mb-0'>Vishnu Raj</h5>
@@ -318,11 +286,26 @@ function Home() {
                         </div>
                     </div>
 
+                
+                    </div>
+
                 </div>
 
             </div>
+            
 
     )
 }
 
 export default Home
+
+
+    // <div className='col-12 col-md-4'>
+    //                     <div className='card shadow p-4 h-100 border-0'>
+    //                         <div className='text-warning mb-3'></div>
+    //                         <FaStar/><FaStar/><FaStar/><FaStar/><FaStar/>
+    //                         </div>
+    //                         <p className='text-muted'>“A great platform for motorcycle lovers. The bike details and booking features make everything convenient.”</p>
+    //                         <h5 className='mt-auto mb-0'>Vishnu Raj</h5>
+    //                         <small className='text-muted'>Adventure Rider</small>
+    //                     </div>
